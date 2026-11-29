@@ -25,11 +25,11 @@ AI를 켜 두고도 첫 줄에서 멈추는 사람을 위한 실전 활용 노�
 
 각 장의 프롬프트는 복사해서 바로 쓰도록 원문 그대로 실었습니다. 더 자주 쓰는 루틴과 복사용 원문은 아래 페이지에 모아 두었습니다.
 
-- 실전 루틴과 프롬프트 원문: https://kimdoosi.com/archive
-- 무료 API 가이드: https://kimdoosi.com/exaone
+- [실전 루틴과 프롬프트 원문](https://kimdoosi.com/archive)
+- [무료 API 가이드](https://kimdoosi.com/exaone)
 
 ## 이 책의 원고
 
 이 책은 GitHub 저장소의 마크다운 원고로 관리됩니다. 오탈자와 잘못된 설명을 발견하면 저장소의 이슈로 알려 주세요. 확인 후 반영합니다.
 
-- 원고 저장소: https://github.com/noivan0/kimdoosi-wikidocs
+- [원고 저장소](https://github.com/noivan0/kimdoosi-wikidocs)
